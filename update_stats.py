@@ -590,6 +590,21 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         "rax": "ai-agents-ml",
         "sam": "ai-agents-ml",
         "torchax": "ai-agents-ml",
+        # Evidence 2026-12-11: tpu-sync (renamed from tpu-raiden, no
+        # description) is a KV-cache orchestration and transfer library for
+        # LLM inference and RL training on Cloud TPUs; it fell to the generic
+        # Languages bucket.
+        "tpu-sync": "ai-agents-ml",
+        # Evidence 2026-12-11: monster-mash (no description) is the SIGGRAPH
+        # Asia sketch-based 3D modeling and animation tool.
+        "monster-mash": "graphics-media-xr",
+        # Evidence 2026-12-11: myanmar-tools detects and converts Zawgyi text
+        # encoding in five languages; "font" wording pulled it into Graphics.
+        "myanmar-tools": "languages-sdks-libraries",
+        # Evidence 2026-12-11: private-join-and-compute (no description, revived
+        # 2026-12-11) implements a private set intersection-sum cryptographic
+        # protocol; it fell to the generic Languages bucket.
+        "private-join-and-compute": "security-privacy-reliability",
         "tunix": "ai-agents-ml",
         "xnnpack": "ai-agents-ml",
         "yggdrasil-decision-forests": "ai-agents-ml",
