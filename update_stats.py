@@ -605,6 +605,10 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         # 2026-12-11) implements a private set intersection-sum cryptographic
         # protocol; it fell to the generic Languages bucket.
         "private-join-and-compute": "security-privacy-reliability",
+        # Evidence 2026-12-15: three-live is sandboxed Three.js for AI, mobile
+        # and CAD (topics threejs, gltf, usdz, android-xr, spatial-computing,
+        # visionos); the "sandbox" term pulled it into Security & Reliability.
+        "three-live": "graphics-media-xr",
         "tunix": "ai-agents-ml",
         "xnnpack": "ai-agents-ml",
         "yggdrasil-decision-forests": "ai-agents-ml",
