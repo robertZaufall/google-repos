@@ -197694,9 +197694,9 @@
           "stars": 5708
         },
         "google/GNM": {
-          "forks": 418,
-          "pushed_at": "2026-12-20T03:10:27Z",
-          "stars": 4731
+          "forks": 471,
+          "pushed_at": "2026-12-21T12:00:30Z",
+          "stars": 5465
         },
         "google/GTMAppAuth": {
           "forks": 251,
@@ -197706,7 +197706,7 @@
         "google/GoogleSignIn-iOS": {
           "forks": 294,
           "pushed_at": "2026-12-18T03:54:25Z",
-          "stars": 767
+          "stars": 766
         },
         "google/OpenSK": {
           "forks": 359,
@@ -197720,8 +197720,8 @@
         },
         "google/XNNPACK": {
           "forks": 614,
-          "pushed_at": "2026-12-21T05:43:04Z",
-          "stars": 2543
+          "pushed_at": "2026-12-21T10:33:54Z",
+          "stars": 2545
         },
         "google/Xee": {
           "forks": 53,
@@ -197739,54 +197739,54 @@
           "stars": 892
         },
         "google/adk-docs": {
-          "forks": 1599,
+          "forks": 1601,
           "pushed_at": "2026-12-19T00:56:13Z",
           "stars": 1564
         },
         "google/adk-go": {
-          "forks": 993,
-          "pushed_at": "2026-12-21T05:46:07Z",
-          "stars": 9109
+          "forks": 994,
+          "pushed_at": "2026-12-21T11:50:48Z",
+          "stars": 9110
         },
         "google/adk-java": {
-          "forks": 474,
-          "pushed_at": "2026-12-18T16:03:03Z",
-          "stars": 1824
+          "forks": 475,
+          "pushed_at": "2026-12-21T11:18:14Z",
+          "stars": 1825
         },
         "google/adk-js": {
-          "forks": 292,
+          "forks": 295,
           "pushed_at": "2026-12-19T09:51:48Z",
           "stars": 1539
         },
         "google/adk-kotlin": {
           "forks": 63,
-          "pushed_at": "2026-12-18T22:26:46Z",
+          "pushed_at": "2026-12-21T12:04:07Z",
           "stars": 344
         },
         "google/adk-python": {
-          "forks": 4591,
+          "forks": 4594,
           "pushed_at": "2026-12-21T02:55:46Z",
-          "stars": 22758
+          "stars": 22766
         },
         "google/adk-recipes": {
-          "forks": 3005,
-          "pushed_at": "2026-12-19T02:31:42Z",
+          "forks": 3006,
+          "pushed_at": "2026-12-21T10:14:34Z",
           "stars": 10811
         },
         "google/adk-web": {
-          "forks": 293,
+          "forks": 294,
           "pushed_at": "2026-12-18T18:39:33Z",
           "stars": 1091
         },
         "google/agentmesh": {
           "forks": 273,
           "pushed_at": "2026-12-20T22:01:32Z",
-          "stars": 1980
+          "stars": 1981
         },
         "google/agents-cli": {
           "forks": 771,
           "pushed_at": "2026-12-18T18:28:43Z",
-          "stars": 6619
+          "stars": 6620
         },
         "google/alioth": {
           "forks": 41,
@@ -197804,9 +197804,9 @@
           "stars": 230
         },
         "google/android-cuttlefish": {
-          "forks": 279,
+          "forks": 280,
           "pushed_at": "2026-12-20T13:41:23Z",
-          "stars": 778
+          "stars": 779
         },
         "google/android-emulator-container-scripts": {
           "forks": 299,
@@ -197819,14 +197819,14 @@
           "stars": 898
         },
         "google/angle": {
-          "forks": 787,
-          "pushed_at": "2026-12-21T04:13:37Z",
+          "forks": 788,
+          "pushed_at": "2026-12-21T11:36:48Z",
           "stars": 4146
         },
         "google/anneal": {
-          "forks": 159,
+          "forks": 160,
           "pushed_at": "2026-12-19T08:18:35Z",
-          "stars": 4786
+          "stars": 4793
         },
         "google/aqt": {
           "forks": 36,
@@ -197834,12 +197834,12 @@
           "stars": 368
         },
         "google/artemis": {
-          "forks": 2196,
+          "forks": 2199,
           "pushed_at": "2026-10-01T21:37:15Z",
-          "stars": 19241
+          "stars": 19250
         },
         "google/auto": {
-          "forks": 1230,
+          "forks": 1229,
           "pushed_at": "2026-12-17T21:49:40Z",
           "stars": 10563
         },
@@ -197856,10 +197856,10 @@
         "google/ax": {
           "forks": 865,
           "pushed_at": "2026-12-18T20:43:06Z",
-          "stars": 15389
+          "stars": 15394
         },
         "google/benchmark": {
-          "forks": 1849,
+          "forks": 1851,
           "pushed_at": "2026-12-14T20:03:59Z",
           "stars": 10581
         },
@@ -197871,7 +197871,7 @@
         "google/bindiff": {
           "forks": 250,
           "pushed_at": "2026-12-16T17:19:08Z",
-          "stars": 3274
+          "stars": 3276
         },
         "google/binexport": {
           "forks": 251,
@@ -197911,7 +197911,7 @@
         "google/budoux": {
           "forks": 56,
           "pushed_at": "2026-12-21T05:45:38Z",
-          "stars": 1816
+          "stars": 1817
         },
         "google/bughunters": {
           "forks": 67,
@@ -197919,14 +197919,14 @@
           "stars": 354
         },
         "google/bumble": {
-          "forks": 165,
+          "forks": 166,
           "pushed_at": "2026-12-17T13:36:20Z",
           "stars": 606
         },
         "google/cadvisor": {
           "forks": 2517,
           "pushed_at": "2026-12-14T15:50:04Z",
-          "stars": 19603
+          "stars": 19604
         },
         "google/caliper": {
           "forks": 113,
@@ -197954,18 +197954,18 @@
           "stars": 662
         },
         "google/certificate-transparency-go": {
-          "forks": 333,
+          "forks": 334,
           "pushed_at": "2026-12-08T16:25:17Z",
           "stars": 1223
         },
         "google/clasp": {
-          "forks": 531,
+          "forks": 532,
           "pushed_at": "2026-12-17T21:29:42Z",
           "stars": 5938
         },
         "google/closure-compiler": {
           "forks": 1196,
-          "pushed_at": "2026-12-21T03:40:07Z",
+          "pushed_at": "2026-12-21T11:42:00Z",
           "stars": 7713
         },
         "google/closure-templates": {
@@ -198010,7 +198010,7 @@
         },
         "google/copybara": {
           "forks": 366,
-          "pushed_at": "2026-12-19T05:35:11Z",
+          "pushed_at": "2026-12-21T11:04:50Z",
           "stars": 3982
         },
         "google/cpu_features": {
@@ -198024,17 +198024,17 @@
           "stars": 579
         },
         "google/crosvm": {
-          "forks": 196,
+          "forks": 197,
           "pushed_at": "2026-12-21T01:12:21Z",
-          "stars": 1393
+          "stars": 1394
         },
         "google/crubit": {
           "forks": 99,
-          "pushed_at": "2026-12-21T02:40:45Z",
+          "pushed_at": "2026-12-21T10:37:14Z",
           "stars": 1169
         },
         "google/dart-neats": {
-          "forks": 99,
+          "forks": 100,
           "pushed_at": "2026-12-07T09:32:02Z",
           "stars": 512
         },
@@ -198044,8 +198044,8 @@
           "stars": 440
         },
         "google/dawn": {
-          "forks": 254,
-          "pushed_at": "2026-12-20T14:57:28Z",
+          "forks": 255,
+          "pushed_at": "2026-12-21T09:39:20Z",
           "stars": 1254
         },
         "google/deepsomatic": {
@@ -198126,7 +198126,7 @@
         "google/elephant-goldfish-model": {
           "forks": 2070,
           "pushed_at": "2026-12-20T13:32:47Z",
-          "stars": 27784
+          "stars": 27799
         },
         "google/error-prone": {
           "forks": 849,
@@ -198151,7 +198151,7 @@
         "google/fhir": {
           "forks": 209,
           "pushed_at": "2026-12-04T18:11:59Z",
-          "stars": 964
+          "stars": 963
         },
         "google/fiddle": {
           "forks": 24,
@@ -198159,17 +198159,17 @@
           "stars": 390
         },
         "google/filament": {
-          "forks": 2336,
+          "forks": 2337,
           "pushed_at": "2026-12-18T18:49:11Z",
           "stars": 20926
         },
         "google/flatbuffers": {
-          "forks": 3796,
+          "forks": 3797,
           "pushed_at": "2026-12-15T19:02:09Z",
           "stars": 26700
         },
         "google/flax": {
-          "forks": 869,
+          "forks": 870,
           "pushed_at": "2026-12-17T17:04:14Z",
           "stars": 7392
         },
@@ -198186,7 +198186,7 @@
         "google/fonts": {
           "forks": 2994,
           "pushed_at": "2026-12-21T00:43:19Z",
-          "stars": 20929
+          "stars": 20933
         },
         "google/fully-homomorphic-encryption": {
           "forks": 281,
@@ -198206,7 +198206,7 @@
         "google/gemma.cpp": {
           "forks": 683,
           "pushed_at": "2026-12-18T22:46:31Z",
-          "stars": 7110
+          "stars": 7111
         },
         "google/gin-config": {
           "forks": 129,
@@ -198225,7 +198225,7 @@
         },
         "google/go-attestation": {
           "forks": 121,
-          "pushed_at": "2026-12-17T22:31:03Z",
+          "pushed_at": "2026-12-21T06:22:24Z",
           "stars": 454
         },
         "google/go-cloud": {
@@ -198241,7 +198241,7 @@
         "google/go-containerregistry": {
           "forks": 732,
           "pushed_at": "2026-12-17T20:29:10Z",
-          "stars": 4183
+          "stars": 4184
         },
         "google/go-github": {
           "forks": 2588,
@@ -198265,7 +198265,7 @@
         },
         "google/go-tpm-tools": {
           "forks": 127,
-          "pushed_at": "2026-12-17T20:30:18Z",
+          "pushed_at": "2026-12-21T10:17:34Z",
           "stars": 313
         },
         "google/google-api-objectivec-client-for-rest": {
@@ -198301,7 +198301,7 @@
         "google/googletest": {
           "forks": 11046,
           "pushed_at": "2026-12-19T03:22:26Z",
-          "stars": 39900
+          "stars": 39901
         },
         "google/googletest-rust": {
           "forks": 40,
@@ -198330,7 +198330,7 @@
         },
         "google/ground-android": {
           "forks": 158,
-          "pushed_at": "2026-12-15T14:17:10Z",
+          "pushed_at": "2026-12-21T11:29:48Z",
           "stars": 299
         },
         "google/ground-platform": {
@@ -198346,10 +198346,10 @@
         "google/gsocguides": {
           "forks": 213,
           "pushed_at": "2026-12-09T06:01:01Z",
-          "stars": 545
+          "stars": 546
         },
         "google/gson": {
-          "forks": 4581,
+          "forks": 4582,
           "pushed_at": "2026-12-15T14:48:42Z",
           "stars": 24247
         },
@@ -198361,7 +198361,7 @@
         "google/guava": {
           "forks": 11259,
           "pushed_at": "2026-12-18T23:58:41Z",
-          "stars": 51930
+          "stars": 51931
         },
         "google/guice": {
           "forks": 1677,
@@ -198374,8 +198374,8 @@
           "stars": 338
         },
         "google/heir": {
-          "forks": 184,
-          "pushed_at": "2026-12-21T03:05:28Z",
+          "forks": 185,
+          "pushed_at": "2026-12-21T11:53:12Z",
           "stars": 965
         },
         "google/hiba": {
@@ -198385,8 +198385,8 @@
         },
         "google/highway": {
           "forks": 523,
-          "pushed_at": "2026-12-19T13:53:14Z",
-          "stars": 6051
+          "pushed_at": "2026-12-21T08:35:23Z",
+          "stars": 6052
         },
         "google/honggfuzz": {
           "forks": 546,
@@ -198404,13 +198404,13 @@
           "stars": 279
         },
         "google/ios-webkit-debug-proxy": {
-          "forks": 486,
+          "forks": 487,
           "pushed_at": "2026-11-11T00:00:56Z",
           "stars": 6223
         },
         "google/j2cl": {
           "forks": 168,
-          "pushed_at": "2026-12-20T06:16:56Z",
+          "pushed_at": "2026-12-21T11:32:01Z",
           "stars": 1387
         },
         "google/j2objc": {
@@ -198441,12 +198441,12 @@
         "google/jni-bind": {
           "forks": 42,
           "pushed_at": "2026-12-14T13:01:51Z",
-          "stars": 339
+          "stars": 340
         },
         "google/jpegli": {
           "forks": 72,
           "pushed_at": "2026-11-18T15:01:47Z",
-          "stars": 444
+          "stars": 445
         },
         "google/jsir": {
           "forks": 39,
@@ -198480,23 +198480,23 @@
         },
         "google/kf": {
           "forks": 72,
-          "pushed_at": "2026-12-17T12:23:42Z",
+          "pushed_at": "2026-12-21T07:40:51Z",
           "stars": 409
         },
         "google/ksp": {
           "forks": 439,
-          "pushed_at": "2026-12-17T09:56:52Z",
+          "pushed_at": "2026-12-21T12:01:53Z",
           "stars": 3480
         },
         "google/kube-startup-cpu-boost": {
           "forks": 48,
-          "pushed_at": "2026-12-18T13:24:49Z",
+          "pushed_at": "2026-12-21T10:32:21Z",
           "stars": 676
         },
         "google/langextract": {
-          "forks": 2802,
+          "forks": 2803,
           "pushed_at": "2026-12-16T21:29:40Z",
-          "stars": 39752
+          "stars": 39754
         },
         "google/langfun": {
           "forks": 88,
@@ -198519,7 +198519,7 @@
           "stars": 266
         },
         "google/libphonenumber": {
-          "forks": 2202,
+          "forks": 2201,
           "pushed_at": "2026-12-17T10:01:57Z",
           "stars": 18420
         },
@@ -198539,9 +198539,9 @@
           "stars": 563
         },
         "google/magika": {
-          "forks": 1198,
+          "forks": 1199,
           "pushed_at": "2026-12-15T14:47:11Z",
-          "stars": 18940
+          "stars": 18941
         },
         "google/mangle": {
           "forks": 159,
@@ -198556,12 +198556,12 @@
         "google/material-design-icons": {
           "forks": 9740,
           "pushed_at": "2026-10-23T02:18:57Z",
-          "stars": 54543
+          "stars": 54544
         },
         "google/mcp": {
           "forks": 556,
           "pushed_at": "2026-12-19T03:26:31Z",
-          "stars": 4792
+          "stars": 4793
         },
         "google/mcp-security": {
           "forks": 161,
@@ -198570,13 +198570,13 @@
         },
         "google/mdbook-i18n-helpers": {
           "forks": 58,
-          "pushed_at": "2026-12-10T18:32:05Z",
+          "pushed_at": "2026-12-21T10:53:41Z",
           "stars": 230
         },
         "google/mecari": {
           "forks": 20,
-          "pushed_at": "2026-12-21T04:08:04Z",
-          "stars": 508
+          "pushed_at": "2026-12-21T11:14:58Z",
+          "stars": 509
         },
         "google/mediapy": {
           "forks": 33,
@@ -198586,7 +198586,7 @@
         "google/meridian": {
           "forks": 331,
           "pushed_at": "2026-12-18T23:43:57Z",
-          "stars": 1649
+          "stars": 1650
         },
         "google/minijail": {
           "forks": 49,
@@ -198621,7 +198621,7 @@
         "google/model-viewer": {
           "forks": 985,
           "pushed_at": "2026-12-18T21:46:45Z",
-          "stars": 8443
+          "stars": 8445
         },
         "google/monster-mash": {
           "forks": 187,
@@ -198631,7 +198631,7 @@
         "google/mozc": {
           "forks": 618,
           "pushed_at": "2026-12-20T02:09:25Z",
-          "stars": 3055
+          "stars": 3057
         },
         "google/mozc-devices": {
           "forks": 187,
@@ -198650,7 +198650,7 @@
         },
         "google/nearby": {
           "forks": 228,
-          "pushed_at": "2026-12-21T05:03:58Z",
+          "pushed_at": "2026-12-21T08:14:36Z",
           "stars": 1001
         },
         "google/neuroglancer": {
@@ -198670,7 +198670,7 @@
         },
         "google/nomulus": {
           "forks": 308,
-          "pushed_at": "2026-12-20T18:09:40Z",
+          "pushed_at": "2026-12-21T11:31:30Z",
           "stars": 1823
         },
         "google/nsjail": {
@@ -198699,13 +198699,13 @@
           "stars": 739
         },
         "google/or-tools": {
-          "forks": 2622,
-          "pushed_at": "2026-12-19T17:33:35Z",
-          "stars": 14701
+          "forks": 2624,
+          "pushed_at": "2026-12-21T10:57:48Z",
+          "stars": 14703
         },
         "google/orbax": {
-          "forks": 120,
-          "pushed_at": "2026-12-18T22:26:24Z",
+          "forks": 121,
+          "pushed_at": "2026-12-21T09:27:02Z",
           "stars": 550
         },
         "google/osdfir-infrastructure": {
@@ -198715,7 +198715,7 @@
         },
         "google/oss-fuzz": {
           "forks": 3068,
-          "pushed_at": "2026-12-19T00:30:26Z",
+          "pushed_at": "2026-12-21T11:09:47Z",
           "stars": 13044
         },
         "google/oss-rebuild": {
@@ -198731,7 +198731,7 @@
         "google/osv-scanner": {
           "forks": 914,
           "pushed_at": "2026-12-21T01:15:12Z",
-          "stars": 11841
+          "stars": 11843
         },
         "google/osv.dev": {
           "forks": 410,
@@ -198759,9 +198759,9 @@
           "stars": 348
         },
         "google/perfetto": {
-          "forks": 986,
-          "pushed_at": "2026-12-21T00:22:02Z",
-          "stars": 6972
+          "forks": 988,
+          "pushed_at": "2026-12-21T11:23:32Z",
+          "stars": 6976
         },
         "google/play-services-plugins": {
           "forks": 175,
@@ -198826,7 +198826,7 @@
         "google/re2": {
           "forks": 1275,
           "pushed_at": "2026-12-08T06:12:48Z",
-          "stars": 9876
+          "stars": 9878
         },
         "google/re2j": {
           "forks": 166,
@@ -198866,7 +198866,7 @@
         "google/s2geometry": {
           "forks": 365,
           "pushed_at": "2026-12-15T00:05:03Z",
-          "stars": 2755
+          "stars": 2756
         },
         "google/safebrowsing": {
           "forks": 141,
@@ -198895,18 +198895,18 @@
         },
         "google/santa-tracker-web": {
           "forks": 192,
-          "pushed_at": "2026-12-20T11:20:43Z",
-          "stars": 679
+          "pushed_at": "2026-12-21T07:50:25Z",
+          "stars": 680
         },
         "google/scaaml": {
-          "forks": 65,
-          "pushed_at": "2026-12-15T09:58:14Z",
+          "forks": 66,
+          "pushed_at": "2026-12-21T09:23:34Z",
           "stars": 209
         },
         "google/schema-dts": {
           "forks": 59,
           "pushed_at": "2026-11-01T19:13:31Z",
-          "stars": 1276
+          "stars": 1277
         },
         "google/sec-gemini": {
           "forks": 96,
@@ -198921,7 +198921,7 @@
         "google/security-research": {
           "forks": 615,
           "pushed_at": "2026-12-16T17:21:08Z",
-          "stars": 4779
+          "stars": 4780
         },
         "google/seesaw": {
           "forks": 504,
@@ -198930,7 +198930,7 @@
         },
         "google/sentencepiece": {
           "forks": 1410,
-          "pushed_at": "2026-12-21T00:03:34Z",
+          "pushed_at": "2026-12-21T10:20:44Z",
           "stars": 12221
         },
         "google/seqio": {
@@ -198949,8 +198949,8 @@
           "stars": 421
         },
         "google/site-kit-wp": {
-          "forks": 408,
-          "pushed_at": "2026-12-21T05:27:20Z",
+          "forks": 409,
+          "pushed_at": "2026-12-21T11:54:14Z",
           "stars": 1413
         },
         "google/skia": {
@@ -198959,9 +198959,9 @@
           "stars": 11108
         },
         "google/skills": {
-          "forks": 2191,
-          "pushed_at": "2026-12-19T00:10:39Z",
-          "stars": 26363
+          "forks": 2207,
+          "pushed_at": "2026-12-21T08:56:10Z",
+          "stars": 26425
         },
         "google/skywater-pdk": {
           "forks": 500,
@@ -198976,7 +198976,7 @@
         "google/smali": {
           "forks": 75,
           "pushed_at": "2026-12-18T13:01:18Z",
-          "stars": 412
+          "stars": 413
         },
         "google/snappy": {
           "forks": 1069,
@@ -198994,18 +198994,18 @@
           "stars": 2813
         },
         "google/styleguide": {
-          "forks": 12901,
+          "forks": 12902,
           "pushed_at": "2026-12-17T00:45:41Z",
-          "stars": 39967
+          "stars": 39968
         },
         "google/swiftshader": {
           "forks": 348,
           "pushed_at": "2026-12-17T21:08:46Z",
-          "stars": 2584
+          "stars": 2586
         },
         "google/syzkaller": {
           "forks": 1485,
-          "pushed_at": "2026-12-19T10:11:50Z",
+          "pushed_at": "2026-12-21T11:34:10Z",
           "stars": 6443
         },
         "google/tcmalloc": {
@@ -199025,12 +199025,12 @@
         },
         "google/tf-quant-finance": {
           "forks": 705,
-          "pushed_at": "2026-12-11T11:04:08Z",
+          "pushed_at": "2026-12-21T10:08:44Z",
           "stars": 5608
         },
         "google/three-live": {
           "forks": 84,
-          "pushed_at": "2026-12-21T06:08:34Z",
+          "pushed_at": "2026-12-21T06:58:49Z",
           "stars": 637
         },
         "google/timesketch": {
@@ -199045,7 +199045,7 @@
         },
         "google/tpu-sync": {
           "forks": 65,
-          "pushed_at": "2026-12-21T01:11:19Z",
+          "pushed_at": "2026-12-21T07:22:18Z",
           "stars": 207
         },
         "google/triage-party": {
@@ -199075,8 +199075,8 @@
         },
         "google/tunix": {
           "forks": 401,
-          "pushed_at": "2026-12-20T18:05:42Z",
-          "stars": 2552
+          "pushed_at": "2026-12-21T08:22:33Z",
+          "stars": 2553
         },
         "google/turbinia": {
           "forks": 176,
@@ -199130,7 +199130,7 @@
         },
         "google/wireit": {
           "forks": 141,
-          "pushed_at": "2026-12-17T08:22:14Z",
+          "pushed_at": "2026-12-21T11:43:27Z",
           "stars": 6439
         },
         "google/woff2": {
@@ -199149,9 +199149,9 @@
           "stars": 1150
         },
         "google/xls": {
-          "forks": 355,
-          "pushed_at": "2026-12-19T07:36:51Z",
-          "stars": 2017
+          "forks": 356,
+          "pushed_at": "2026-12-21T10:03:28Z",
+          "stars": 2018
         },
         "google/xrblocks": {
           "forks": 111,
@@ -199170,13 +199170,13 @@
         },
         "google/yggdrasil-decision-forests": {
           "forks": 89,
-          "pushed_at": "2026-12-18T16:34:47Z",
+          "pushed_at": "2026-12-21T09:55:21Z",
           "stars": 683
         },
         "google/zerocopy": {
           "forks": 212,
-          "pushed_at": "2026-12-18T23:49:06Z",
-          "stars": 2688
+          "pushed_at": "2026-12-21T09:45:18Z",
+          "stars": 2689
         },
         "google/zimtohrli": {
           "forks": 17,
@@ -199186,12 +199186,12 @@
         "google/zopfli": {
           "forks": 363,
           "pushed_at": "2026-12-18T20:14:30Z",
-          "stars": 3624
+          "stars": 3625
         },
         "google/zx": {
           "forks": 1341,
           "pushed_at": "2026-12-11T21:43:44Z",
-          "stars": 45901
+          "stars": 45902
         }
       }
     }
